@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Billing Statement System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <div class="card-header">
+    <span class="drop"></span>
+    <h1>Water Billing Statement</h1>
+  </div>
+
+  <label for="custName">Customer Name</label>
+  <input type="text" id="custName" placeholder="e.g. Juan Dela Cruz">
+
+  <label for="consumption">Water Consumption (Cubic Meter)</label>
+  <input type="number" id="consumption" placeholder="e.g. 100" min="0">
+
+  <label for="custType">Customer Type</label>
+  <select id="custType">
+    <option value="Regular">Regular</option>
+    <option value="Senior Citizen">Senior Citizen</option>
+    <option value="Solo Parent">Solo Parent</option>
+  </select>
+
+  <div class="btn-row">
+    <button id="generateBtn">Generate Bill</button>
+    <button id="resetBtn" type="button">Reset</button>
+  </div>
+
+  <div class="meta-row">
+    <span class="counter">Transactions Processed : <span id="txnCount">0</span></span>
+  </div>
+  <div class="error" id="errorMsg"></div>
+
+  <pre id="billOutput"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
